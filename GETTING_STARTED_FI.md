@@ -84,7 +84,7 @@ Parituskoodin nollaaminen poistaa aiemmin paritettujen laitteiden oikeuden ja sa
 
 ## Ongelmatilanteet
 
-- **Tunnistettu hinta on väärä:** testaa seuranta uudelleen ja valitse näkyvä tuotteen hinta. Varmista, ettei Scoutly valinnut yksikköhintaa, ostoskorin summaa, kuukausierää tai yliviivattua vanhaa hintaa.
+- **Hintaa ei löydy tai tunnistettu hinta on väärä:** testaa seuranta uudelleen ja valitse näkyvä tuotteen hinta. Valitse Androidissa **Osoita hinta sivulta** (tai **Väärä hinta?**) ja napauta hintaa kaupan omalla sivulla. Varmista, ettei Scoutly valinnut yksikköhintaa, ostoskorin summaa, kuukausierää tai yliviivattua vanhaa hintaa.
 - **Tietokoneen ilmoitus ei saapunut:** pidä Scoutly käynnissä ilmaisinalueella, varmista että tietokone on hereillä ja lähetä ntfy-testi Asetuksista.
 - **Androidin taustatarkistus viivästyy:** salli ilmoitukset, poista Scoutlyn akkukäytön optimointi ja varmista, että seurannan suorittava laite sisältää Androidin.
 - **Synkronointi epäonnistuu:** tarkista projektin osoite ja avain, suorita uusin SQL-asennustiedosto ja varmista, että laitteilla on samat paritustiedot.

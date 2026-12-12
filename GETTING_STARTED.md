@@ -84,7 +84,7 @@ Resetting the pairing code revokes previously paired devices and re-encrypts the
 
 ## Troubleshooting
 
-- **The detected price is wrong:** test the monitor again and select the visible product price. Check that Scoutly did not select a unit price, cart total, monthly payment, or crossed-out old price.
+- **No price is found, or the detected price is wrong:** test the monitor again and select the visible product price. On Android, choose **Tap the price on the page** (or **Not the right price?**) and tap the price on the shop's own page. Check that Scoutly did not select a unit price, cart total, monthly payment, or crossed-out old price.
 - **A desktop notification did not arrive:** keep Scoutly running in the tray, confirm the computer is awake, and send an ntfy test from Settings.
 - **Android background checks are delayed:** allow notifications, disable battery optimization for Scoutly, and confirm the monitor's execution owner includes Android.
 - **Synchronization fails:** verify the Project URL and key, run the latest setup SQL, and confirm both devices use the same pairing details.
