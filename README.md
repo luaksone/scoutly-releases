@@ -1,7 +1,7 @@
 # Scoutly
 
-[![Windows](https://img.shields.io/badge/Windows-1.12.46-0078D4?logo=windows11&logoColor=white)](https://github.com/luaksone/scoutly-releases/releases/latest)
-[![Android](https://img.shields.io/badge/Android-1.4.46-3DDC84?logo=android&logoColor=white)](https://github.com/luaksone/scoutly-releases/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-1.12.47-0078D4?logo=windows11&logoColor=white)](https://github.com/luaksone/scoutly-releases/releases/latest)
+[![Android](https://img.shields.io/badge/Android-1.4.47-3DDC84?logo=android&logoColor=white)](https://github.com/luaksone/scoutly-releases/releases/latest)
 [![License](https://img.shields.io/badge/License-Freeware-4B5563)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/luaksone/scoutly-releases?label=Latest%20release&color=675CFF)](https://github.com/luaksone/scoutly-releases/releases/latest)
 
@@ -13,15 +13,15 @@ New to Scoutly? See the [getting-started guide](GETTING_STARTED.md) ([suomeksi](
 
 ## Latest package update
 
-Compare recorded prices, browse alerts by monitor and find new offer magazines. See the [full release notes](https://github.com/luaksone/scoutly-releases/releases/tag/v1.12.46).
+TechBBS forum and thread monitors work again. See the [full release notes](https://github.com/luaksone/scoutly-releases/releases/tag/v1.12.47).
 
-- Review 30-day and 90-day price history and compare other stores. Scoutly rechecks unusual price changes before alerting you.
-- Snooze a monitor while checks continue. Windows also offers morning and evening notification summaries.
-- Search magazines, mark issues read and opt in to alerts for new publications from pinned stores.
-- Android uses version code 61 and keeps the existing signing certificate.
+- TechBBS now shows a "Validating browser..." page first. Scoutly recognizes such check pages and opens them in its built-in browser, which passes them by itself.
+- When a site shows a check page instead of its content, the check reports a robot check instead of "No value was found".
+- On Android, TechBBS may still ask a question for a second page in a row, such as a thread's newest page; that check reports a robot check. The APK uses version code 62 and keeps the existing signing certificate.
+- After updating, use **Check now** once on each TechBBS monitor to return it to its usual schedule.
 - If you're upgrading from **Scoutly for Windows 1.12.42 or earlier**, export your data first if you need every check. The history upgrade removes repeated older checks, keeps price changes and prevents earlier versions from opening the upgraded data.
 
-The **Supabase SQL** is unchanged since 1.12.34. If you have already run it, no action is needed. Otherwise, run [the complete Free Plan SQL upgrade](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.46/Scoutly-Supabase-Free-Plan-1.12.46.sql) once in the existing project's SQL Editor to enable incremental clearing for workspace deletion and pairing resets. You can keep your current pairing. The [SQL bundle and setup guide](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.46/Scoutly-Supabase-1.12.46.zip) includes usage queries.
+The **Supabase SQL** is unchanged since 1.12.34. If you have already run it, no action is needed. Otherwise, run [the complete Free Plan SQL upgrade](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.47/Scoutly-Supabase-Free-Plan-1.12.47.sql) once in the existing project's SQL Editor to enable incremental clearing for workspace deletion and pairing resets. You can keep your current pairing. The [SQL bundle and setup guide](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.47/Scoutly-Supabase-1.12.47.zip) includes usage queries.
 
 ## What Scoutly does
 
@@ -46,9 +46,9 @@ The Windows application also provides listing comparison, correction, and advanc
 
 | Platform | Package | Version |
 | --- | --- | --- |
-| Windows | [Installer](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.46/Scoutly-Setup-1.12.46-x64.exe) | 1.12.46 |
-| Windows | [Portable application](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.46/Scoutly-Portable-1.12.46-x64.exe) | 1.12.46 |
-| Android | [APK](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.46/Scoutly-Mobile-1.4.46-release.apk) | 1.4.46 |
+| Windows | [Installer](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.47/Scoutly-Setup-1.12.47-x64.exe) | 1.12.47 |
+| Windows | [Portable application](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.47/Scoutly-Portable-1.12.47-x64.exe) | 1.12.47 |
+| Android | [APK](https://github.com/luaksone/scoutly-releases/releases/download/v1.12.47/Scoutly-Mobile-1.4.47-release.apk) | 1.4.47 |
 
 The Windows installer adds Scoutly to the system normally. The portable build can be run without installation. Android may require permission to install applications from the browser or file manager used to open the APK.
 
@@ -65,7 +65,7 @@ SHA-256 hashes for the current packages are listed in [SHA256SUMS.txt](SHA256SUM
 On Windows, a downloaded file can be checked with PowerShell:
 
 ```powershell
-Get-FileHash .\Scoutly-Setup-1.12.46-x64.exe -Algorithm SHA256
+Get-FileHash .\Scoutly-Setup-1.12.47-x64.exe -Algorithm SHA256
 ```
 
 Compare the reported hash with the corresponding entry in `SHA256SUMS.txt`. Versions 1.12.18 / 1.4.19 also verify future releases against the publisher key embedded in the app and [signed release manifest](scoutly-release-manifest.json).
