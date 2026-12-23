@@ -28,6 +28,13 @@ For a product price, compare Scoutly's result with the visible page. Do not acce
 
 Dynamic pages may need browser rendering. Standard or static checks are lighter and are the better choice when they work correctly.
 
+### Quick actions on Android
+
+- Swipe a monitor to the right to check it now.
+- Hold a monitor to pause, pin, edit or delete it, to open its page or to compare stores.
+- Pull down on a monitor's own page to check only that monitor.
+- In **Alerts**, swipe to the right to snooze a monitor's alerts and to the left to delete the alert. Hold an alert for more choices.
+
 ## Configure ntfy notifications
 
 ntfy can forward desktop Scoutly alerts to a phone or email.

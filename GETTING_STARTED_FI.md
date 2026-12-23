@@ -28,6 +28,13 @@ Vertaa hintaseurannan tulosta sivulla näkyvään tuotteen hintaan. Älä hyväk
 
 Dynaaminen sivu saattaa edellyttää selainrenderöintiä. Tavallinen eli staattinen tarkistus kuluttaa vähemmän resursseja ja on parempi valinta silloin, kun se toimii oikein.
 
+### Pikatoiminnot Androidissa
+
+- Tarkista seuranta heti pyyhkäisemällä sitä oikealle.
+- Pidä seurantaa painettuna, kun haluat keskeyttää, kiinnittää, muokata tai poistaa sen, avata sen sivun tai vertailla kauppoja.
+- Vedä seurannan omalla sivulla alaspäin, niin vain se tarkistetaan.
+- Pyyhkäise **Hälytykset**-sivulla oikealle, kun haluat lykätä seurannan hälytyksiä, ja vasemmalle, kun haluat poistaa hälytyksen. Pidä hälytystä painettuna, niin näet muut toiminnot.
+
 ## ntfy-ilmoitusten määrittäminen
 
 ntfy voi välittää tietokoneen Scoutly-hälytykset puhelimeen tai sähköpostiin.
